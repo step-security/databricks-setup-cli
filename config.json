@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "databricks/setup-cli",
+    "synced_tag": "v1.19.0",
+    "synced_commit": "9230f12203ef173d0b901846f62a55ce997efef7",
+    "archived": false
+  }
+}
